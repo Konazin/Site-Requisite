@@ -1,0 +1,60 @@
+.section {
+  background-color: var(--black-deep);
+  background-image:
+    linear-gradient(rgba(149, 183, 91, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(149, 183, 91, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+  padding: var(--space-2xl) 3rem;
+}
+
+.title {
+  color: var(--white);
+  margin-bottom: 3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.card {
+  background: rgba(50, 58, 43, 0.45);
+  border: 1px solid rgba(149, 183, 91, 0.14);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: border-color 0.25s, background 0.25s, transform 0.2s;
+}
+
+.card:hover {
+  border-color: rgba(149, 183, 91, 0.42);
+  background: rgba(50, 58, 43, 0.72);
+  transform: translateY(-3px);
+}
+
+.iconWrap {
+  width: 46px;
+  height: 46px;
+  background: rgba(149, 183, 91, 0.13);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.1rem;
+}
+
+.cardTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.cardDesc {
+  font-size: 0.85rem;
+  color: rgba(252, 250, 252, 0.52);
+  line-height: 1.65;
+}
+
+@media (max-width: 1024px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px)  { .grid { grid-template-columns: 1fr; } .section { padding: var(--space-xl) 1.5rem; } }

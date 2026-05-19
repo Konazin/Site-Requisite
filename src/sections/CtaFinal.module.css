@@ -1,0 +1,21 @@
+.section {
+  background: var(--green-accent);
+  text-align: center;
+  padding: var(--space-2xl) 3rem;
+}
+
+.section h2 {
+  color: var(--black-deep);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin-bottom: 1rem;
+}
+
+.section p {
+  font-size: 1.05rem;
+  color: rgba(28, 28, 27, 0.68);
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+}
+
+@media (max-width: 640px) { .section { padding: var(--space-xl) 1.5rem; } }

@@ -1,0 +1,120 @@
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 3rem;
+  height: 72px;
+  background: rgba(28, 28, 27, 0.85);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.scrolled {
+  background: rgba(28, 28, 27, 0.97);
+  border-color: rgba(149, 183, 91, 0.15);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logoText {
+  font-family: var(--font);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.02em;
+}
+
+.links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.link {
+  font-family: var(--font);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(252, 250, 252, 0.6);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+  letter-spacing: 0.01em;
+  padding: 0;
+}
+
+.link:hover,
+.active {
+  color: var(--green-accent);
+}
+
+.cta {
+  font-family: var(--font);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--black-deep);
+  background: var(--green-accent);
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.02em;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.cta:hover {
+  background: #a8cc6b;
+  transform: translateY(-1px);
+}
+
+/* Burger */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.burgerLine {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+@media (max-width: 900px) {
+  .nav { padding: 0 1.5rem; }
+
+  .links {
+    position: fixed;
+    top: 72px;
+    left: 0; right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: rgba(28, 28, 27, 0.98);
+    border-bottom: 1px solid rgba(149, 183, 91, 0.15);
+    transform: translateY(-110%);
+    transition: transform 0.35s ease;
+    padding: 1.5rem;
+  }
+
+  .links.open { transform: translateY(0); }
+
+  .link { font-size: 1rem; padding: 0.75rem 0; display: block; width: 100%; }
+
+  .burger { display: flex; }
+
+  .cta { display: none; }
+}
